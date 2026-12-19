@@ -17,7 +17,7 @@ from core.rag_engine import ask_question
 
 # ── Page config ────────────────────────────────────────────────────────────────
 st.set_page_config(
-    page_title="MeetMind AI",
+    page_title="AI-video_assistant",
     page_icon="🧠",
     layout="wide",
     initial_sidebar_state="expanded",
@@ -328,7 +328,7 @@ def render_dashboard():
             Your meetings, understood by AI.
         </h1>
         <p style="color:#64748B;margin-top:0.5rem;font-size:1rem;">
-            Upload a video or paste a YouTube link — MeetMind AI handles the rest.
+            Upload a video or paste a YouTube link — AI-Assistant handles the rest.
         </p>
     </div>
     """, unsafe_allow_html=True)
